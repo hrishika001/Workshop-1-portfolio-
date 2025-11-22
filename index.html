@@ -1,1 +1,152 @@
-index.html
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio Website</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <script src="https://kit.fontawesome.com/8f5486b1b4.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="css\style.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <ul>
+          <li><a href="#Home">Bio</a></li>
+          <li><a href="#About">About</a></li>
+          <li><a href="#Qualifications">Education</a></li>
+          <li><a href="#Interest">Interest</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Home Section -->
+      <section id="Home">
+        <div class="description">
+          <h1>Hello, This is</h1>
+          <h2><span>Hrishika Kamat</span></h2>
+          <h3>
+            An <span>enthusiastic</span> person who loves <br />
+            to explore things around her.
+          </h3>
+          <button class="getInTouch">Get in touch</button>
+        </div>
+        <div>
+          <img src="image\Screenshot 2025-03-18 210858.png" alt="Profile Image" width="230" height="220" />
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="About">
+        <h2>About me:</h2>
+        <p>
+          As a vibrant and driven individual with limited computer-related
+          expertise, I'm eager to investigate opportunities in the realm of
+          cybersecurity. I'm excited to contribute my love of communication and
+          commitment to quality in a dynamic learning environment. I also aspire
+          to have a positive influence while developing professionally.
+        </p>
+      </section>
+
+      <!-- Qualifications Section -->
+      <section id="Qualifications">
+        <h2>My Qualifications:</h2>
+        <table border="1">
+          <tr>
+            <th>Degree</th>
+            <th>Institute</th>
+            <th>Board</th>
+            <th>Marks/G.P.A</th>
+          </tr>
+          <tr>
+            <td>Secondary School</td>
+            <td>Kathmandu International School</td>
+            <td>N.E.B</td>
+            <td>3.61</td>
+          </tr>
+          <tr>
+            <td>+2/High School</td>
+            <td>Xavier International School</td>
+            <td>N.E.B</td>
+            <td>3.42</td>
+          </tr>
+          <tr>
+            <td>Undergraduate Program</td>
+            <td>Herald College Kathmandu</td>
+            <td>Running</td>
+            <td>Running</td>
+          </tr>
+        </table>
+      </section>
+
+      <!-- Interest Section -->
+<section id="projects">
+  <h2>Projects</h2>
+
+  <div id="project-list">
+      <div class="project-card">
+        <img src="image\Grocery.png">
+        <h3>Grocery App</h3>
+        <p>A responsive e-commerce grocery website featuring product categories, shopping cart, user login, and dynamic product sliders built with HTML, CSS, and JavaScript.</p>
+      </div>
+      <div class="project-card">
+        <img src="image\Text_to_Speech.png">
+        <h3>Text to Speech</h3>
+        <p>A React-based Text-to-Speech application that converts written text into clear, natural audio using the Web Speech API.</p>
+      </div>
+      <div class="project-card">
+        <img src="image\Password_Generator.png">
+        <h3>Passwrod Generator</h3>
+        <p>A secure password generator with options for uppercase, lowercase, numbers, and symbols, built using HTML, CSS, and JavaScript.</p>
+      </div>
+  </div>
+</section>
+
+
+      <!-- Contact Section -->
+      <section id="contact">
+        <form >
+          <h2>Connect with me:</h2>
+          <p>Feel free to contact me</p>
+
+          <label for="name">Name:</label> <br />
+          <input type="text" id="name" name="name" required /><br />
+
+          <label for="email">Email:</label><br />
+          <input type="email" id="email" name="email" required /><br />
+
+          <label for="comment">Message:</label><br />
+          <textarea
+            name="message"
+            id="comment"
+            placeholder="Enter your comment"
+            required
+          ></textarea
+          ><br />
+
+          <button type="submit">Submit</button><br />
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-container">
+          <div class="footer-left">
+             
+              <div class="social-icons">
+                  <a href="https://www.facebook.com/" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+                  <a href="https://www.instagram.com/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                  <a href="mailto:your.email@example.com"><i class="fa-solid fa-envelope"></i></a>
+              </div>
+          </div>
+          <div class="footer-right">
+            <p>&copy;2025 Hrishika Kamat</p>
+              <p>Designed by Hrishika Kamat</p>
+          </div>
+      </div>
+  </footer>

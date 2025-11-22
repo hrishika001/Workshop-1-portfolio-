@@ -1,1 +1,365 @@
-style.css
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}   
+
+body {
+    margin: 20px;
+    background-color: #f5f5dc;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.navbar {
+    width: 35%;
+}
+
+.navbar ul {
+    margin-left: 10px;
+    margin-bottom: 40px;
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+
+.navbar ul li {
+    font-size: 15px;
+    font-weight: 600;
+    padding: 10px;
+    color: #b27245;
+}
+
+.navbar ul li:hover * {
+    color: #321203;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: inherit;
+}
+
+#Home {
+    width: 85%;
+    display: flex;
+    justify-content: space-between;
+    background-color: white;
+}
+
+#Home div img {
+    width: 450px;
+    height: 400px;
+}
+
+#Home div h1 {
+    margin-top: 30px;
+    background: -webkit-linear-gradient(left, #a0522d, #cd853f, #deb887);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 30px;
+}
+
+#Home div h2 * {
+    font-size: 50px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+}
+
+#Home div h3 {
+    font-size: 18px;
+    color: #ac8877;
+    font-weight: lighter;
+}
+
+.description {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.Home div button {
+    width: 150px;
+    padding: 10px;
+    margin-top: 70px;
+    border-radius: 5px;
+    font-size: 18px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    letter-spacing: 1.25px;
+    background: #e3a070;
+    color: #fff;
+    border: none;
+}
+
+#Home div button:hover {
+    background-color: #a0522d;
+}
+
+section {
+    padding: 30px;
+    background-color: #fcf2d3;
+    margin: 30px auto;
+    width: 85%;
+    border-radius: 12px;
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out;
+}
+
+section:hover {
+    transform: scale(1.02);
+}
+
+h1, h2 {
+    color: #4b3621;
+    letter-spacing: 1.5px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    background: #fff8e1;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+table, th, td {
+    border: none;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background: #8b4513;
+    color: white;
+}
+
+td {
+    background: #d2b48c;
+}
+
+/*#interests {
+    text-align: center;
+    padding: 40px;
+    background-color: #f6f1e9;
+    color: #4b3621;
+}
+
+#interests h2 {
+    font-size: 24px;
+    color: #8b4513;
+    text-align: left;
+    padding-bottom: 20px;
+}
+
+#interest-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+.interest-card {
+    background-color: #d2b48c;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    border: 2px solid rgba(222, 184, 135, 0.7);
+    box-shadow: 0px 0px 15px rgba(222, 184, 135, 0.2);
+    transition: 0.3s ease-in-out;
+}
+
+.interest-card:hover {
+    transform: scale(1.05);
+    border-color: #cd853f;
+}
+
+.interest-card i {
+    font-size: 32px;
+    color: #4b3621;
+    margin-bottom: 10px;
+}
+
+.interest-card h3 {
+    font-size: 18px;
+    font-weight: bold;
+    color: #4b3621;
+    margin-bottom: 10px;
+}*/
+#projects {
+    width: 85%;
+    margin: 30px auto;
+    padding: 40px;
+    background-color: #fcf2d3;
+    border-radius: 12px;
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out;
+}
+
+#projects:hover {
+    transform: scale(1.02);
+}
+
+#projects h2 {
+    text-align: center;
+    font-size: 30px;
+    color: #4b3621;
+    margin-bottom: 20px;
+    letter-spacing: 1.5px;
+}
+
+/* Scrollable horizontal list */
+#project-list {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    padding: 10px;
+    scrollbar-width: thin;
+    scrollbar-color: #8b4513 #e7d5bc;
+}
+
+#project-list::-webkit-scrollbar {
+    height: 10px;
+}
+
+#project-list::-webkit-scrollbar-thumb {
+    background: #8b4513;
+    border-radius: 10px;
+}
+
+#project-list::-webkit-scrollbar-track {
+    background: #e7d5bc;
+}
+
+/* Individual project cards */
+.project-card {
+    min-width: 280px;
+    background: #d2b48c;
+    padding: 20px;
+    border-radius: 12px;
+    border-left: 5px solid #8b4513;
+    box-shadow: 0 8px 14px rgba(0, 0, 0, 0.2);
+    transition: 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 20px rgba(139, 69, 19, 0.3);
+}
+
+/* Project images */
+.project-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* Project titles */
+.project-card h3 {
+    font-size: 22px;
+    color: #4b3621;
+    margin-bottom: 10px;
+}
+
+/* Project descriptions */
+.project-card p {
+    font-size: 16px;
+    color: #4b3621;
+    line-height: 1.5;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 2px solid #8b4513;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+input:focus, textarea:focus {
+    border-color: #4b3621;
+    outline: none;
+}
+
+button {
+    background: #8b4513;
+    color: white;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #a0522d;
+    color: #ffffff;
+    transform: scale(1.05);
+}
+
+footer {
+    background-color: #7c564f;
+    padding: 20px 0;
+    color: #ffffff;
+    font-size: 14px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 10px;
+}
+
+.footer-left {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.footer-left p {
+    margin: 0;
+    color: #d2b48c;
+}
+
+.footer-right {
+    color: #d2b48c;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icons a {
+    text-decoration: none;
+    color: #47200e;
+    font-size: 18px;
+    transition: 0.3s ease-in-out;
+}
+
+.social-icons a:hover {
+    color: #cd853f;
+    transform: scale(1.2);
+}
+
+
+.bio {
+    background-color: #4b3621;
+    color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    margin: 30px auto;
+    width: 85%;
+}
